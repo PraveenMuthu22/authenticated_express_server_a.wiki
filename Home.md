@@ -1,6 +1,6 @@
 # NodeJS Express server with MongoDB database and JWT authentication
 
-This is the completed project of this tutorial on medium.
+This is the completed project of [this tutorial](https://medium.com/@praveenmuth2/6dc6f5acbf13) on medium.
 
 ### To run the project
 
