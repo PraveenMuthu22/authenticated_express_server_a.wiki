@@ -1,0 +1,13 @@
+# NodeJS Express server with MongoDB database and JWT authentication
+
+This is the completed project of this tutorial on medium.
+
+# To run the project
+
+1. Clone it locally.
+2. Run `npm install` in the project root.
+3. In `app.js`, change the value of constant `CONNECTION_STRING` to your MongoDB connection string.
+4. Run `npm run start` to run the project.
+
+
+
