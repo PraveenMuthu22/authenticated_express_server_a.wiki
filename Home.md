@@ -2,7 +2,7 @@
 
 This is the completed project of this tutorial on medium.
 
-# To run the project
+### To run the project
 
 1. Clone it locally.
 2. Run `npm install` in the project root.
